@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soccer Game</title>
+    <style>
+        canvas {
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to the Soccer Game</h1>
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    <script>
+        let canvas = document.getElementById('gameCanvas');
+        let context = canvas.getContext('2d');
+
+        // Game initialization
+        function init() {
+            // Initialize game variables
+            console.log('Game initialized.');
+        }
+
+        // Load and start the game
+        function startGame() {
+            init();
+            // Game loop
+            requestAnimationFrame(gameLoop);
+        }
+
+        function gameLoop() {
+            // Update game state
+            update();
+            // Draw to canvas
+            draw();
+            requestAnimationFrame(gameLoop);
+        }
+
+        function update() {
+            // Update game logic
+        }
+
+        function draw() {
+            // Draw everything
+            context.clearRect(0, 0, canvas.width, canvas.height);
+            // Drawing logic here
+        }
+
+        window.onload = startGame;
+    </script>
+</body>
+</html>
